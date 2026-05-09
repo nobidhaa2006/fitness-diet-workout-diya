@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FitNova | 100 Days Transformation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+
+background:
+linear-gradient(rgba(5,8,22,0.93),rgba(5,8,22,0.96)),
+url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2070&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.45);
+backdrop-filter:blur(15px);
+z-index:1000;
+border-bottom:1px solid rgba(0,255,179,0.15);
+}
+
+.logo{
+font-size:34px;
+font-weight:700;
+background:linear-gradient(to right,#00ffb3,#00c3ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00ffb3;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:150px 10%;
+
+background:
+linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.8)),
+url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.hero-content{
+max-width:1000px;
+}
+
+.hero h1{
+font-size:85px;
+line-height:95px;
+margin-bottom:25px;
+}
+
+.hero h1 span{
+background:linear-gradient(to right,#00ffb3,#00c3ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:20px;
+line-height:36px;
+color:#ddd;
+}
+
+.hero-btns{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:16px 35px;
+border:none;
+border-radius:50px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:0.4s;
+}
+
+.btn-primary{
+background:linear-gradient(to right,#00ffb3,#00c3ff);
+color:black;
+}
+
+.btn-secondary{
+background:transparent;
+border:2px solid #00ffb3;
+color:white;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #00ffb3;
+}
+
+/* SECTION */
+
+section{
+padding:100px 8%;
+}
+
+/* TITLES */
+
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-title h2{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.section-title p{
+font-size:18px;
+color:#ccc;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(8,15,35,0.88);
+border:1.5px solid rgba(0,255,179,0.18);
+padding:35px;
+border-radius:28px;
+backdrop-filter:blur(15px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#00ffb3;
+box-shadow:0 0 35px rgba(0,255,179,0.2);
+}
+
+.card i{
+font-size:45px;
+margin-bottom:20px;
+color:#00ffb3;
+}
+
+.card h3{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:32px;
+color:#ddd;
+}
+
+/* CONTENT BOX */
+
+.content-box{
+background:
+linear-gradient(rgba(12,18,38,0.92),
+rgba(12,18,38,0.92)),
+url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2070&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+
+padding:45px;
+border-radius:30px;
+margin-bottom:50px;
+border:2px solid rgba(0,255,179,0.15);
+transition:0.4s;
+}
+
+.content-box:hover{
+transform:translateY(-5px);
+border-color:#00ffb3;
+box-shadow:0 0 35px rgba(0,255,179,0.2);
+}
+
+.content-box h3{
+font-size:35px;
+margin-bottom:25px;
+color:#00ffb3;
+}
+
+.content-box h4{
+font-size:24px;
+margin:25px 0 15px;
+color:#00c3ff;
+}
+
+.content-box p{
+line-height:34px;
+margin-bottom:15px;
+color:#ddd;
+}
+
+.content-box ul{
+padding-left:25px;
+}
+
+.content-box ul li{
+line-height:34px;
+margin-bottom:10px;
+color:#ddd;
+}
+
+/* TABLE */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table th{
+background:linear-gradient(to right,#00ffb3,#00c3ff);
+color:black;
+padding:18px;
+}
+
+table td{
+background:rgba(15,24,48,0.95);
+padding:18px;
+border-bottom:1px solid rgba(255,255,255,0.08);
+text-align:center;
+}
+
+/* SPECIAL BACKGROUND */
+
+.food-bg{
+background:
+linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.78)),
+url('https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=2070&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+.workout-bg{
+background:
+linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.78)),
+url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=2070&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+/* FOOTER */
+
+footer{
+background:#02030a;
+padding:60px 8%;
+text-align:center;
+}
+
+.socials{
+margin:25px 0;
+}
+
+.socials i{
+width:52px;
+height:52px;
+line-height:52px;
+border-radius:50%;
+margin:0 10px;
+background:#10182f;
+border:1px solid rgba(0,255,179,0.15);
+transition:0.4s;
+cursor:pointer;
+}
+
+.socials i:hover{
+background:#00ffb3;
+color:black;
+transform:translateY(-5px);
+}
+
+footer p{
+color:#aaa;
+line-height:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:52px;
+line-height:65px;
+}
+
+nav ul{
+display:none;
+}
+
+.section-title h2{
+font-size:38px;
+}
+
+.content-box{
+padding:28px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">FitNova</div>
+
+<ul>
+<li><a href="#plan">Plan</a></li>
+<li><a href="#diet">Diet</a></li>
+<li><a href="#workout">Workout</a></li>
+<li><a href="#foods">Foods</a></li>
+<li><a href="#advice">Advice</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+100 Days <span>Transformation</span>
+</h1>
+
+<p>
+Complete healthy and fitness transformation guide including
+fat loss, weight gain, workout routines,
+healthy foods, beginner guidance,
+motivation and realistic transformation advice.
+</p>
+
+<div class="hero-btns">
+
+<button class="btn btn-primary">
+Start Journey
+</button>
+
+<button class="btn btn-secondary">
+Explore Fitness
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TRANSFORMATION PLAN -->
+
+<section id="plan">
+
+<div class="section-title">
+<h2>100 Days Transformation Steps</h2>
+<p>Complete transformation roadmap</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-fire"></i>
+<h3>Track Calories</h3>
+<p>
+Track maintenance calories and maintain proper deficit or surplus.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-chart-line"></i>
+<h3>Calculate Macros</h3>
+<p>
+Manage proteins, carbs and fats for fat loss and muscle building.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-dumbbell"></i>
+<h3>Strength Training</h3>
+<p>
+Train 3-4 days weekly with proper form and consistency.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-bed"></i>
+<h3>Proper Sleep</h3>
+<p>
+Sleep 6-8 hours daily for recovery and muscle growth.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-glass-water"></i>
+<h3>Hydration</h3>
+<p>
+Drink enough water and maintain fibre and vitamins.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-heart"></i>
+<h3>Stay Consistent</h3>
+<p>
+Consistency is the biggest key behind transformation.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- BEGINNER ADVICE -->
+
+<section id="advice">
+
+<div class="section-title">
+<h2>Beginner Advice</h2>
+<p>How to properly follow this plan</p>
+</div>
+
+<div class="content-box">
+
+<ul>
+
+<li>Track calories and protein daily.</li>
+
+<li>Train consistently 3-4 days weekly.</li>
+
+<li>Focus on exercise form first.</li>
+
+<li>Drink enough water daily.</li>
+
+<li>Sleep properly every night.</li>
+
+<li>Take progress photos every 2 weeks.</li>
+
+<li>Stay patient and trust the process.</li>
+
+<li>Do not compare your progress with others.</li>
+
+<li>Consistency matters more than perfection.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- WHAT TO EXPECT -->
+
+<section class="workout-bg">
+
+<div class="section-title">
+<h2>What To Expect</h2>
+<p>Realistic 100 days expectations</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>First 2 Weeks</h3>
+
+<p>
+Your body starts adapting to workouts and nutrition.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>30 Days</h3>
+
+<p>
+Better stamina, improved sleep and visible fat loss begins.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>60 Days</h3>
+
+<p>
+Strength increases and body composition improves.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>100 Days</h3>
+
+<p>
+Noticeable transformation in fitness, confidence and discipline.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COMMON MISTAKES -->
+
+<section>
+
+<div class="section-title">
+<h2>Common Mistakes</h2>
+<p>Things that slow your progress</p>
+</div>
+
+<div class="content-box">
+
+<ul>
+
+<li>Skipping protein intake.</li>
+
+<li>Not sleeping enough.</li>
+
+<li>Expecting instant results.</li>
+
+<li>Overeating cheat meals.</li>
+
+<li>Poor exercise form.</li>
+
+<li>Being inconsistent.</li>
+
+<li>Changing workout plans too often.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- FAT LOSS -->
+
+<section id="diet" class="food-bg">
+
+<div class="section-title">
+<h2>Fat Loss Diet Plan</h2>
+<p>2000 KCAL Sample Diet</p>
+</div>
+
+<div class="content-box">
+
+<h3>Breakfast</h3>
+
+<table>
+
+<tr>
+<th>Food</th>
+<th>Quantity</th>
+<th>Calories</th>
+</tr>
+
+<tr>
+<td>Milk</td>
+<td>250 ML</td>
+<td>168 KCAL</td>
+</tr>
+
+<tr>
+<td>Egg Whites</td>
+<td>6 Nos</td>
+<td>103 KCAL</td>
+</tr>
+
+<tr>
+<td>Sugar</td>
+<td>20g</td>
+<td>77 KCAL</td>
+</tr>
+
+<tr>
+<td>Cucumber</td>
+<td>2 Whole</td>
+<td>84 KCAL</td>
+</tr>
+
+</table>
+
+<h4>Lunch</h4>
+
+<ul>
+<li>Chicken Breast → 200gm</li>
+<li>White Rice → 300gm</li>
+<li>Cauliflower → 250gm</li>
+<li>Broccoli & Beetroot can be included</li>
+</ul>
+
+<h4>Evening Snack</h4>
+
+<ul>
+<li>Banana → 1 Whole</li>
+<li>Cooked Green Gram → 100gm</li>
+</ul>
+
+<h4>Dinner</h4>
+
+<ul>
+<li>Egg → 2 Nos</li>
+<li>Chappati → 3 Nos</li>
+<li>Chicken Breast → 200gm</li>
+<li>Whey Protein → 1 Scoop</li>
+</ul>
+
+<h4>Total Macros</h4>
+
+<ul>
+<li>Protein → 185gm</li>
+<li>Fats → 35gm</li>
+<li>Carbs → 230gm</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- WEIGHT GAIN -->
+
+<section class="food-bg">
+
+<div class="section-title">
+<h2>Weight Gain Diet Plan</h2>
+<p>3000 KCAL Muscle Gain Plan</p>
+</div>
+
+<div class="content-box">
+
+<h3>Meal 1</h3>
+
+<ul>
+<li>Wheat Bread → 4 Slice</li>
+<li>Sweet Potato → 100gm</li>
+<li>Peanut Butter → 25gm</li>
+<li>Milk → 200ml</li>
+<li>Banana → 120gm</li>
+</ul>
+
+<h3>Meal 2</h3>
+
+<ul>
+<li>Oats → 50gm</li>
+<li>Milk → 200ml</li>
+<li>Peanut Butter → 25gm</li>
+<li>Dates</li>
+<li>Cashew</li>
+<li>Badam</li>
+</ul>
+
+<h3>Meal 3</h3>
+
+<ul>
+<li>Cooked Rice → 300gm</li>
+<li>Curd → 130gm</li>
+<li>Carrot → 60gm</li>
+<li>Soya Chunks Bhurji → 150gm</li>
+</ul>
+
+<h4>Total Macros</h4>
+
+<ul>
+<li>Protein → 110gm</li>
+<li>Carbs → 380gm</li>
+<li>Fats → 120gm</li>
+<li>Fibre → 50gm</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- HOME WORKOUTS -->
+
+<section id="workout" class="workout-bg">
+
+<div class="section-title">
+<h2>Home Workouts</h2>
+<p>Cardio and fat loss exercises</p>
+</div>
+
+<div class="content-box">
+
+<table>
+
+<tr>
+<th>Exercise</th>
+<th>Sets & Reps</th>
+</tr>
+
+<tr>
+<td>Burpee</td>
+<td>3 × 15</td>
+</tr>
+
+<tr>
+<td>Pushup</td>
+<td>3 × 15</td>
+</tr>
+
+<tr>
+<td>Squat</td>
+<td>3 × 15</td>
+</tr>
+
+<tr>
+<td>Plank</td>
+<td>3 × 1 Min</td>
+</tr>
+
+<tr>
+<td>Jumping Jack</td>
+<td>4 × 25</td>
+</tr>
+
+<tr>
+<td>Walking Lunges</td>
+<td>3 × 15</td>
+</tr>
+
+<tr>
+<td>Crunches</td>
+<td>3 × 15</td>
+</tr>
+
+<tr>
+<td>Skipping</td>
+<td>3 Till Failure</td>
+</tr>
+
+<tr>
+<td>Pullups</td>
+<td>3 × 6-8</td>
+</tr>
+
+<tr>
+<td>Mountain Climbers</td>
+<td>3 × 15</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- DUMBBELL WORKOUT -->
+
+<section class="workout-bg">
+
+<div class="section-title">
+<h2>Dumbbell Exercises</h2>
+<p>All muscle group workouts</p>
+</div>
+
+<div class="content-box">
+
+<h3>Chest</h3>
+
+<ul>
+<li>Flat DB Press</li>
+<li>Dumbbell Fly</li>
+<li>Close Grip Press</li>
+</ul>
+
+<h3>Back</h3>
+
+<ul>
+<li>Single Arm Rows</li>
+<li>DB Lat Pullover</li>
+<li>Double Arm Rows</li>
+</ul>
+
+<h3>Shoulders</h3>
+
+<ul>
+<li>DB Shoulder Press</li>
+<li>Shoulder Side Raises</li>
+<li>Rear Delt Raises</li>
+</ul>
+
+<h3>Arms</h3>
+
+<ul>
+<li>DB Curls</li>
+<li>Hammer Curls</li>
+<li>DB Tricep Extension</li>
+<li>DB Kickbacks</li>
+</ul>
+
+<h3>Legs</h3>
+
+<ul>
+<li>Goblet Squats</li>
+<li>Walking Lunges</li>
+<li>Standing Calf Raises</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- FOOD SOURCES -->
+
+<section id="foods" class="food-bg">
+
+<div class="section-title">
+<h2>Healthy Food Sources</h2>
+<p>Protein, carbs and healthy fats</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-drumstick-bite"></i>
+
+<h3>Protein Sources</h3>
+
+<p>
+Chicken Breast, Eggs,
+Egg Whites, Paneer,
+Fish, Tofu,
+Rajma and Whey Protein.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bowl-rice"></i>
+
+<h3>Carbohydrates</h3>
+
+<p>
+Rice, Potato,
+Sweet Potato,
+Bread, Oats,
+Idli, Dosa and Banana.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-cheese"></i>
+
+<h3>Healthy Fats</h3>
+
+<p>
+Olive Oil, Cheese,
+Peanut Butter,
+Milk, Avocado
+and Egg Yolk.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-apple-whole"></i>
+
+<h3>Fruits & Vegetables</h3>
+
+<p>
+Broccoli, Beetroot,
+Carrot, Apple,
+Beans, Cucumber,
+Banana and Pomegranate.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FITNESS MINDSET -->
+
+<section>
+
+<div class="content-box">
+
+<h3>Fitness Mindset</h3>
+
+<p>
+Transformation is not about perfection.
+Some days will feel difficult,
+some workouts may feel hard,
+and progress may feel slow.
+But consistency always wins.
+</p>
+
+<p>
+Small improvements every day
+can completely change your body,
+health and confidence over time.
+</p>
+
+</div>
+
+</section>
+
+<!-- FITNESS APPS -->
+
+<section>
+
+<div class="section-title">
+<h2>Fitness Tracking Apps</h2>
+<p>Track your progress properly</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-mobile-screen"></i>
+
+<h3>HealthifyMe</h3>
+
+<p>
+Track foods and calories consumed daily.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>Strong App</h3>
+
+<p>
+Track workouts and exercise form properly.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-shoe-prints"></i>
+
+<h3>Google Steps</h3>
+
+<p>
+Track your daily walking steps and activity.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>FitNova</h2>
+
+<div class="socials">
+
+<i class="fab fa-instagram"></i>
+<i class="fab fa-youtube"></i>
+<i class="fab fa-facebook"></i>
+<i class="fab fa-twitter"></i>
+
+</div>
+
+<p>
+Fitness is not about being better than someone else.
+It's about being better than you used to be.
+</p>
+
+</footer>
+
+</body>
+</html>
